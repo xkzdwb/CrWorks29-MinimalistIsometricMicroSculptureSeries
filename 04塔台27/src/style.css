@@ -1,0 +1,5 @@
+html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#F4F1E8}
+#stage{position:fixed;inset:0;background:#F4F1E8;touch-action:none}
+#stage canvas{display:block;cursor:grab;outline:none}
+#stage canvas:active{cursor:grabbing}
+#err{display:none;position:fixed;left:12px;bottom:12px;max-width:76vw;padding:8px 10px;background:#1F3A4D;color:#F4F1E8;font:12px/1.5 system-ui,sans-serif;white-space:pre-wrap;z-index:9;border-radius:2px}

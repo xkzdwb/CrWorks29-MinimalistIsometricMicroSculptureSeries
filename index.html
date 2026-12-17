@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>极简等距微型立体模型 · 系列</title>
+<style>
+:root{--paper:#f4f1e8;--ink:#2b2b2b;--muted:#7d7a70;--line:rgba(43,43,43,.16);--stone:#8a8f8c}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--paper);color:var(--ink);font-family:"Segoe UI","PingFang SC","Microsoft YaHei",system-ui,sans-serif}
+body{min-height:100vh;padding:clamp(28px,5vw,72px) clamp(20px,5vw,80px) 72px}
+header{max-width:1180px;margin:0 auto clamp(30px,4vw,54px)}
+.eyebrow{display:flex;align-items:center;gap:12px;font:600 10px/1 "Courier New",monospace;letter-spacing:.24em;text-transform:uppercase;color:var(--muted)}
+.eyebrow:before{content:"";display:block;width:34px;height:1px;background:var(--stone);opacity:.7}
+h1{margin:14px 0 0;font-size:clamp(30px,4.4vw,58px);font-weight:650;letter-spacing:-.045em;line-height:1}
+.lede{margin:16px 0 0;max-width:520px;font-size:13px;line-height:1.7;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,1.6vw,22px);max-width:1180px;margin:0 auto}
+a.card{display:block;text-decoration:none;color:inherit;border:1px solid var(--line);background:rgba(255,255,255,.28);border-radius:4px;overflow:hidden;transition:transform .35s ease,box-shadow .35s ease,border-color .35s ease}
+a.card:hover{transform:translateY(-3px);box-shadow:0 16px 40px rgba(60,54,40,.12);border-color:rgba(43,43,43,.28)}
+.thumb{aspect-ratio:16/10;overflow:hidden;background:#ece8dd}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s ease}
+a.card:hover .thumb img{transform:scale(1.025)}
+.meta{display:flex;align-items:baseline;gap:10px;padding:12px 13px 13px}
+.no{font:600 10px/1 "Courier New",monospace;letter-spacing:.12em;color:var(--stone)}
+.name{font-size:14px;font-weight:600;letter-spacing:.02em}
+.desc{grid-column:1/-1;padding:0 13px 14px;font-size:11px;line-height:1.5;color:var(--muted)}
+footer{max-width:1180px;margin:clamp(36px,6vw,72px) auto 0;padding-top:18px;border-top:1px solid var(--line);font-size:11px;line-height:1.7;color:var(--muted)}
+@media(max-width:980px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){body{padding:28px 16px 48px}.grid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){a.card,.thumb img{transition:none}}
+</style>
+</head>
+<body>
+<header>
+<div class="eyebrow">Miniature Diorama Series · 07 Works</div>
+<h1>极简等距<br>微型立体模型</h1>
+<p class="lede">七件放在纸面上的微型立体模型。等距正交视角、低饱和色块、细墨线轮廓与柔和阴影；每件作品都是可独立打开的单文件场景。</p>
+</header>
+<main class="grid">
+  <a class="card" href="01孤岛灯塔/index.html">
+    <div class="thumb"><img src="01孤岛灯塔/preview/hero.png" alt="孤岛灯塔" loading="lazy"></div>
+    <div class="meta"><span class="no">01</span><span class="name">孤岛灯塔</span></div>
+    <div class="desc">深蓝海面 · 岩石小岛 · 白色灯塔</div>
+  </a>
+  <a class="card" href="02岩岬瞭望塔/index.html">
+    <div class="thumb"><img src="02岩岬瞭望塔/preview/hero.png" alt="岩岬瞭望塔" loading="lazy"></div>
+    <div class="meta"><span class="no">02</span><span class="name">岩岬瞭望塔</span></div>
+    <div class="desc">灰白岩岬 · 细高塔身 · 玻璃灯室</div>
+  </a>
+  <a class="card" href="03荒漠补给站/index.html">
+    <div class="thumb"><img src="03荒漠补给站/preview/hero.png" alt="荒漠补给站" loading="lazy"></div>
+    <div class="meta"><span class="no">03</span><span class="name">荒漠补给站</span></div>
+    <div class="desc">沙层切面 · 白屋 · 水塔与越野车</div>
+  </a>
+  <a class="card" href="04塔台27/index.html">
+    <div class="thumb"><img src="04塔台27/preview/hero.png" alt="塔台27" loading="lazy"></div>
+    <div class="meta"><span class="no">04</span><span class="name">塔台27</span></div>
+    <div class="desc">空旷停机坪 · 控制塔 · 长影</div>
+  </a>
+  <a class="card" href="05水上木屋/index.html">
+    <div class="thumb"><img src="05水上木屋/preview/hero.png" alt="水上木屋" loading="lazy"></div>
+    <div class="meta"><span class="no">05</span><span class="name">水上木屋</span></div>
+    <div class="desc">深蓝静水 · 木平台 · 细涟漪</div>
+  </a>
+  <a class="card" href="06潮汐渔屋/index.html">
+    <div class="thumb"><img src="06潮汐渔屋/preview/hero.png" alt="潮汐渔屋" loading="lazy"></div>
+    <div class="meta"><span class="no">06</span><span class="name">潮汐渔屋</span></div>
+    <div class="desc">半沙半水 · 栈桥 · 小木船</div>
+  </a>
+  <a class="card" href="07松岭木屋/index.html">
+    <div class="thumb"><img src="07松岭木屋/preview/hero.png" alt="松岭木屋" loading="lazy"></div>
+    <div class="meta"><span class="no">07</span><span class="name">松岭木屋</span></div>
+    <div class="desc">苔藓坡地 · 针叶树 · 折线石阶</div>
+  </a>
+</main>
+<footer>拖拽旋转 · 滚轮缩放 · 双击复位　/　所有场景离线运行，无外部资源依赖</footer>
+</body>
+</html>
